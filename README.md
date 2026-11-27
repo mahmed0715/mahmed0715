@@ -2,7 +2,7 @@
 
 **AI Engineer · Full-stack developer · Bangladesh**
 
-AI engineer with 10+ years in software. Since 2018 I have built and run [ePrescriptionApp](https://eprescriptionapp.com), a prescription and clinic platform used by 400+ doctors. I am currently Senior Backend AI Engineer at 1web.com inc. Most of my recent work is putting LLMs into production in a medical setting, where being wrong is not acceptable.
+AI engineer with 10+ years in software. Since 2018 I have built and run [ePrescriptionApp](https://eprescriptionapp.com), a prescription and clinic platform used by 400+ doctors. I am currently Senior Backend AI Engineer at 1web.com inc, building the Direct Giving backend for Madinah.com. Most of my recent work is putting LLMs into production in a medical setting, where being wrong is not acceptable.
 
 **AI work in production**
 - 🩺 **Doctor verification with a vision LLM.** Gemini reads registration certificates. Accounts are approved automatically only on a confident match, and everything else goes to a human.
