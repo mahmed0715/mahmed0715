@@ -8,7 +8,7 @@ AI engineer with 10+ years in software. Since 2018 I have built and run [ePrescr
 - 🩺 **Doctor verification with a vision LLM.** Gemini reads registration certificates. Accounts are approved automatically only on a confident match, and everything else goes to a human.
 - 💊 **Cleaning the medicine catalogue.** Several model rounds must agree before a generic name is accepted. A duplicate-detection rule and a weekly crawl of 55,628 registered drugs only propose changes, and an operator approves them.
 - 🎙️ **Voice and Bangla.** Patient voice notes, Bangla patient advice, and a Playwright demo-video engine with AI voice-over.
-- 🔎 **RAG prototype.** Consultation audio → AssemblyAI transcript → Gemini treatment plan, grounded with Pinecone embeddings.
+- 🔎 **[consult-notes-ai](https://github.com/mahmed0715/consult-notes-ai)** (open source). Bangla consultation audio → structured draft note, grounded with RAG; every medicine must be quoted from the transcript.
 
 **Stack:** OpenAI · Anthropic · Gemini · NVIDIA NIM · Pinecone · Node.js · NestJS · MongoDB · Redis · Python · Playwright · Angular · Next.js
 
